@@ -1,0 +1,5 @@
+model,cls,AP50,recall,missed,false_alarms,n_gt
+Exp0_GroundingDINO_zero_shot,oil_spill,0.041,0.421,11,458,19
+Exp0_GroundingDINO_zero_shot,pothole,0.008,0.058,407,355,432
+Exp1_YOLOv8n_real_only,oil_spill,0.319,0.421,11,7,19
+Exp1_YOLOv8n_real_only,pothole,0.455,0.359,277,88,432
